@@ -1,0 +1,5 @@
+[
+  {"role": "c_level", "email": "leadership@tufa.test", "name": "Demo Leadership", "password": "Demo-Leadership-26"},
+  {"role": "manager", "email": "sales@tufa.test", "name": "Demo Sales Manager", "password": "Demo-Sales-2026"},
+  {"role": "coordinator", "email": "coordinator@tufa.test", "name": "Demo Coordinator", "password": "Demo-Coordinator-26"}
+]
